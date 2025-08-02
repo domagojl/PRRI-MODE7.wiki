@@ -42,10 +42,6 @@ Dead Zone je post-apokaliptična survival shooter igra koja koristi Mode7 render
 - Svaki dan donosi više i jačih zombija  
 - Cilj je preživjeti što duže moguće  
 
-### Powerup sustav
-- **Zdravlje** – Obnavlja životne bodove  
-- **Brzina** – Privremeno povećava brzinu kretanja  
-- **Oružje** – Privremeni pristup boljim oružjima  
 
 ### Neprijatelji
 - **Obični zombiji** – Standardni protivnici  
@@ -92,24 +88,6 @@ Svijet je zahvaćen zombie apokalipsom. Igrač je jedan od rijetkih preživjelih
 
 ---
 
-## Audio design
-**Zvučni efekti:**
-- **Oružja:**  
-  - Desert Eagle zvuk za Glock – Snažan, precizan zvuk  
-  - Machine gun zvuk za Uzi – Brz, automatski zvuk  
-- **Ostali efekti:**  
-  - Eksplozije zombija  
-  - Prikupljanje powerupova  
-  - Zvukovi pogotka  
-  - Ambient zvukovi apokalipse  
-
-**Glazba:**
-- Glavni meni – Atmosferična tema  
-- In-game – Napeta, ritmična pozadinska glazba  
-- Level up – Kratki zvuk napretka između dana  
-
----
-
 ## Tehnička specifikacija
 **Engine i alati:**
 - Python 3.11+ – Glavni programski jezik  
@@ -117,14 +95,7 @@ Svijet je zahvaćen zombie apokalipsom. Igrač je jedan od rijetkih preživjelih
 - NumPy – Matematičke operacije za Mode7  
 - Custom Mode7 renderer – Vlastiti sustav za pseudo-3D  
 
-**Arhitektura:**
-- Apply to engine.py  
-- Mode7  
-
-**Performanse:**
-- Cilj FPS: 60  
-- Optimizacija: Učinkovito upravljanje objektima, pygame optimizacije  
-- Kompatibilnost: Windows, macOS, Linux  
+ 
 
 **Sistemski zahtjevi:**  
 **Minimalni:**
